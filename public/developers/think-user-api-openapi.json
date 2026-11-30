@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "DataSpaces",
-    "version": "1.20261117.517"
+    "version": "1.20261127.518"
   },
   "paths": {
     "/composer/{target_name}": {
