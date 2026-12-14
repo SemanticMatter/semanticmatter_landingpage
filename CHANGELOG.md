@@ -1,12 +1,8 @@
 # Changelog
 
-## [v1.20261207.115:](https://github.com/SemanticMatter/semanticmatter_landingpage/tree/HEAD)
+## [v1.20261207.115](https://github.com/SemanticMatter/semanticmatter_landingpage/tree/v1.20261207.115) (2026-12-07)
 
-[Full Changelog](https://github.com/SemanticMatter/semanticmatter_landingpage/compare/v1.20261207.114...HEAD)
-
-**Merged pull requests:**
-
-- Bump cross-spawn from 7.0.6 to 7.1.2 in the npm\_and\_yarn group across 1 directory [\#97](https://github.com/SemanticMatter/semanticmatter_landingpage/pull/97) ([dependabot[bot]](https://github.com/apps/dependabot))
+[Full Changelog](https://github.com/SemanticMatter/semanticmatter_landingpage/compare/v1.20261207.114...v1.20261207.115)
 
 ## [v1.20261207.114](https://github.com/SemanticMatter/semanticmatter_landingpage/tree/v1.20261207.114) (2026-12-07)
 
