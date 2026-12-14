@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "DataSpaces",
-    "version": "1.20261127.518"
+    "version": "1.20261210.520"
   },
   "paths": {
     "/composer/{target_name}": {
@@ -4433,6 +4433,7 @@
         "properties": {
           "file": {
             "type": "string",
+            "format": "binary",
             "contentMediaType": "application/octet-stream",
             "title": "File",
             "description": "The file to upload. This is done as part of a multipart form request. The file's MIME type is used to determine the DataSpaces file type."
