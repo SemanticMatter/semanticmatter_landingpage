@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.20261221.119](https://github.com/SemanticMatter/semanticmatter_landingpage/tree/v1.20261221.119) (2026-12-21)
+
+[Full Changelog](https://github.com/SemanticMatter/semanticmatter_landingpage/compare/v1.20261221.118...v1.20261221.119)
+
 ## [v1.20261221.118](https://github.com/SemanticMatter/semanticmatter_landingpage/tree/v1.20261221.118) (2026-12-21)
 
 [Full Changelog](https://github.com/SemanticMatter/semanticmatter_landingpage/compare/v1.20261214.117...v1.20261221.118)

@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "DataSpaces",
-    "version": "1.20261216.522"
+    "version": "1.20261221.527"
   },
   "paths": {
     "/files/upload": {
